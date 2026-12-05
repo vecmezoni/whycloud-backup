@@ -1,0 +1,24 @@
+{
+  "originHash" : "23988ad2ef886fd89e5493d93beb5503a7fa3719bac25e157e7f6f77ee0fa7c4",
+  "pins" : [
+    {
+      "identity" : "appupdater",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mxcl/AppUpdater.git",
+      "state" : {
+        "revision" : "c274ab3f9a9770e183b7eaed6e82846b85cf8dc8",
+        "version" : "4.2.2"
+      }
+    },
+    {
+      "identity" : "version",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mxcl/Version",
+      "state" : {
+        "revision" : "3043fcd2a50375db76d89ff206a612471833d1c2",
+        "version" : "2.2.1"
+      }
+    }
+  ],
+  "version" : 3
+}

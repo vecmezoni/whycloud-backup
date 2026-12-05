@@ -1,0 +1,83 @@
+name: whyCloudBackup
+options:
+  bundleIdPrefix: com.whycloudbackup
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    MARKETING_VERSION: "0.0.1"
+    CURRENT_PROJECT_VERSION: "0.0.1"
+
+packages:
+  AppUpdater:
+    url: https://github.com/mxcl/AppUpdater.git
+    from: 4.1.0
+
+targets:
+  WhyCloudCore:
+    type: library.static
+    platform: macOS
+    sources:
+      - path: Sources/WhyCloudCore
+    settings:
+      base:
+        PRODUCT_NAME: WhyCloudCore
+        DEFINES_MODULE: YES
+        ENABLE_TESTABILITY: YES
+
+  whyCloudBackup:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/WhyCloudBackup
+      - path: Sources/WhyCloudCore/Resources/Localizable.xcstrings
+        buildPhase: resources
+      - path: assets/Assets.xcassets
+    dependencies:
+      - target: WhyCloudCore
+        embed: false
+      - package: AppUpdater
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: whyCloud Backup
+        CFBundleName: whyCloud Backup
+        CFBundleIconFile: AppIcon.icns
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.utilities
+        NSHighResolutionCapable: true
+        NSLocalNetworkUsageDescription: whyCloud Backup discovers paired devices on your local Wi-Fi network to run automatic encrypted backups.
+        NSBonjourServices:
+          - _apple-mobdev2._tcp
+    settings:
+      base:
+        PRODUCT_NAME: "whyCloud Backup"
+        PRODUCT_BUNDLE_IDENTIFIER: com.whycloudbackup.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: YES
+      configs:
+        Release:
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: "Developer ID Application"
+          OTHER_CODE_SIGN_FLAGS: "--timestamp"
+    scheme:
+      testTargets:
+        - WhyCloudCoreTests
+
+  WhyCloudCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/WhyCloudCoreTests
+    dependencies:
+      - target: WhyCloudCore
+        embed: false
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES

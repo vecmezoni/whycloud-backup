@@ -1,0 +1,2162 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        }
+      }
+    },
+    "%@\n\nwhyCloud Backup will quit now so backups stay in a clean state.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\n\nwhyCloud Backup will quit now so backups stay in a clean state."
+          }
+        }
+      }
+    },
+    "%@ backed up cleanly.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ backed up cleanly."
+          }
+        }
+      }
+    },
+    "%@ hasn’t backed up in over %lld days.": {
+      "comment": "%1$@ is device name, %2$lld is number of days",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ hasn’t backed up in over %2$lld day."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ hasn’t backed up in over %2$lld days."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ · %@ %@–%@": {
+      "comment": "%1$@ is frequency, %2$@ is short weekday, %3$@ is start time, %4$@ is end time",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@ %3$@–%4$@"
+          }
+        }
+      }
+    },
+    "%@ · %@–%@": {
+      "comment": "%1$@ is frequency, %2$@ is start time, %3$@ is end time",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@–%3$@"
+          }
+        }
+      }
+    },
+    "%@ · %lld windows": {
+      "comment": "%1$@ is frequency, %2$lld is count of time windows",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ · %2$lld window"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ · %2$lld windows"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@ · Any Time": {
+      "comment": "%@ is backup frequency e.g. 'Every day'",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Any Time"
+          }
+        }
+      }
+    },
+    "%@ — Backing Up…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — Backing Up…"
+          }
+        }
+      }
+    },
+    "A backup or device operation is currently in progress. Installing the update will cancel it and relaunch whyCloud Backup.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A backup or device operation is currently in progress. Installing the update will cancel it and relaunch whyCloud Backup."
+          }
+        }
+      }
+    },
+    "A backup or device operation is currently in progress. Quitting now will cancel it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A backup or device operation is currently in progress. Quitting now will cancel it."
+          }
+        }
+      }
+    },
+    "About whyCloud Backup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About whyCloud Backup"
+          }
+        }
+      }
+    },
+    "Add Time Range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Time Range"
+          }
+        }
+      }
+    },
+    "Add time range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add time range"
+          }
+        }
+      }
+    },
+    "Allow in Login Items": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow in Login Items"
+          }
+        }
+      }
+    },
+    "Allow whyCloud Backup in System Settings ▸ Privacy & Security ▸ Full Disk Access so AppleMobileBackup can write to MobileSync/Backup.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow whyCloud Backup in System Settings ▸ Privacy & Security ▸ Full Disk Access so AppleMobileBackup can write to MobileSync/Backup."
+          }
+        }
+      }
+    },
+    "Allowed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allowed"
+          }
+        }
+      }
+    },
+    "Allowed Times": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allowed Times"
+          }
+        }
+      }
+    },
+    "Any Time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Any Time"
+          }
+        }
+      }
+    },
+    "AppleMobileBackup binary not found on macOS": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AppleMobileBackup binary not found on macOS"
+          }
+        }
+      }
+    },
+    "AppleMobileBackup exited with code %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AppleMobileBackup exited with code %lld"
+          }
+        }
+      }
+    },
+    "AppleMobileBackup failed to update backup encryption (code %lld)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AppleMobileBackup failed to update backup encryption (code %lld)"
+          }
+        }
+      }
+    },
+    "Automatic updates require running the packaged whyCloud Backup app.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic updates require running the packaged whyCloud Backup app."
+          }
+        }
+      }
+    },
+    "Back Up": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back Up"
+          }
+        }
+      }
+    },
+    "Back Up All Now": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back Up All Now"
+          }
+        }
+      }
+    },
+    "Back Up Now": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back Up Now"
+          }
+        }
+      }
+    },
+    "Backing Up…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backing Up…"
+          }
+        }
+      }
+    },
+    "Backup Failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup Failed"
+          }
+        }
+      }
+    },
+    "Backup Finished": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup Finished"
+          }
+        }
+      }
+    },
+    "Backup Overdue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup Overdue"
+          }
+        }
+      }
+    },
+    "Backup interval must be between 1 and 365 days.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup interval must be between 1 and 365 days."
+          }
+        }
+      }
+    },
+    "Backup password changes are not supported on this macOS version.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup password changes are not supported on this macOS version."
+          }
+        }
+      }
+    },
+    "Backups Skipped Until %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups Skipped Until %@"
+          }
+        }
+      }
+    },
+    "Backups are already in progress for all devices.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups are already in progress for all devices."
+          }
+        }
+      }
+    },
+    "Backups are paused until you turn on encryption. Choose this device ▸ Encryption ▸ Turn On Encryption… in the menu bar.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups are paused until you turn on encryption. Choose this device ▸ Encryption ▸ Turn On Encryption… in the menu bar."
+          }
+        }
+      }
+    },
+    "Backups can start whenever a device is unlocked on Wi-Fi.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups can start whenever a device is unlocked on Wi-Fi."
+          }
+        }
+      }
+    },
+    "Backups of “%@” are now encrypted. Keep the password somewhere safe — backups can’t be restored without it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups of “%@” are now encrypted. Keep the password somewhere safe — backups can’t be restored without it."
+          }
+        }
+      }
+    },
+    "Backups of “%@” are paused until you turn encryption back on.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups of “%@” are paused until you turn encryption back on."
+          }
+        }
+      }
+    },
+    "Backups will run automatically over Wi-Fi according to your schedule.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups will run automatically over Wi-Fi according to your schedule."
+          }
+        }
+      }
+    },
+    "Battery: %lld%%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battery: %lld%%"
+          }
+        }
+      }
+    },
+    "Battery: %lld%%, Charging": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battery: %lld%%, Charging"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Cancel Queued Backup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Queued Backup"
+          }
+        }
+      }
+    },
+    "Cannot remove a device while a backup or encryption update is running.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot remove a device while a backup or encryption update is running."
+          }
+        }
+      }
+    },
+    "Change Backup Password for “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change Backup Password for “%@”"
+          }
+        }
+      }
+    },
+    "Change Password": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change Password"
+          }
+        }
+      }
+    },
+    "Change Password…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change Password…"
+          }
+        }
+      }
+    },
+    "Check for Updates…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for Updates…"
+          }
+        }
+      }
+    },
+    "Checking for Updates…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking for Updates…"
+          }
+        }
+      }
+    },
+    "Connect your iPhone or iPad with a USB cable and unlock it.\n\nWhen asked on the device, tap Trust and enter your passcode.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect your iPhone or iPad with a USB cable and unlock it.\n\nWhen asked on the device, tap Trust and enter your passcode."
+          }
+        }
+      }
+    },
+    "Connecting…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting…"
+          }
+        }
+      }
+    },
+    "Couldn’t Change Login Item": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Change Login Item"
+          }
+        }
+      }
+    },
+    "Couldn’t Change Password": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Change Password"
+          }
+        }
+      }
+    },
+    "Couldn’t Install Update": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Install Update"
+          }
+        }
+      }
+    },
+    "Couldn’t Open Folder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Open Folder"
+          }
+        }
+      }
+    },
+    "Couldn’t Pair Device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Pair Device"
+          }
+        }
+      }
+    },
+    "Couldn’t Prepare Update": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Prepare Update"
+          }
+        }
+      }
+    },
+    "Couldn’t Remove Device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Remove Device"
+          }
+        }
+      }
+    },
+    "Couldn’t Resume Backups": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Resume Backups"
+          }
+        }
+      }
+    },
+    "Couldn’t Skip Backups": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Skip Backups"
+          }
+        }
+      }
+    },
+    "Couldn’t Start Backup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Start Backup"
+          }
+        }
+      }
+    },
+    "Couldn’t Turn Off Encryption": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Turn Off Encryption"
+          }
+        }
+      }
+    },
+    "Couldn’t Turn On Encryption": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t Turn On Encryption"
+          }
+        }
+      }
+    },
+    "Current Password": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Password"
+          }
+        }
+      }
+    },
+    "Custom…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom…"
+          }
+        }
+      }
+    },
+    "Device Trust Expired": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device Trust Expired"
+          }
+        }
+      }
+    },
+    "Device is busy with another operation.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device is busy with another operation."
+          }
+        }
+      }
+    },
+    "Devices": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devices"
+          }
+        }
+      }
+    },
+    "Download, install, and relaunch whyCloud Backup now?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download, install, and relaunch whyCloud Backup now?"
+          }
+        }
+      }
+    },
+    "Duplicate device UDID in state.json: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate device UDID in state.json: %@"
+          }
+        }
+      }
+    },
+    "Each device backs up once per interval when unlocked on Wi-Fi.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each device backs up once per interval when unlocked on Wi-Fi."
+          }
+        }
+      }
+    },
+    "Encrypted Backups: Off": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encrypted Backups: Off"
+          }
+        }
+      }
+    },
+    "Encrypted Backups: On": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encrypted Backups: On"
+          }
+        }
+      }
+    },
+    "Encrypted Backups: Unknown": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encrypted Backups: Unknown"
+          }
+        }
+      }
+    },
+    "Encryption": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encryption"
+          }
+        }
+      }
+    },
+    "Encryption Is Off": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encryption Is Off"
+          }
+        }
+      }
+    },
+    "Encryption Is On": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encryption Is On"
+          }
+        }
+      }
+    },
+    "Encryption Required for %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encryption Required for %@"
+          }
+        }
+      }
+    },
+    "Enter a password to protect backups. You’ll need this password to restore.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a password to protect backups. You’ll need this password to restore."
+          }
+        }
+      }
+    },
+    "Enter the current backup password to turn off encryption. Automatic backups will pause while encryption is off.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the current backup password to turn off encryption. Automatic backups will pause while encryption is off."
+          }
+        }
+      }
+    },
+    "Enter the same password twice.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the same password twice."
+          }
+        }
+      }
+    },
+    "Enter your current password and a new password.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter your current password and a new password."
+          }
+        }
+      }
+    },
+    "Every %lld days": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Every day"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Every %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Every 2 Weeks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every 2 Weeks"
+          }
+        }
+      }
+    },
+    "Every Day": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every Day"
+          }
+        }
+      }
+    },
+    "Every Week": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every Week"
+          }
+        }
+      }
+    },
+    "Failed replacing %@: errno %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed replacing %1$@: errno %2$lld"
+          }
+        }
+      }
+    },
+    "Failed to load Apple MobileDevice.framework": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to load Apple MobileDevice.framework"
+          }
+        }
+      }
+    },
+    "Failed to lock %@: errno %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to lock %1$@: errno %2$lld"
+          }
+        }
+      }
+    },
+    "Failed to open lock file %@: errno %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to open lock file %1$@: errno %2$lld"
+          }
+        }
+      }
+    },
+    "Failed to open temp file %@: errno %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to open temp file %1$@: errno %2$lld"
+          }
+        }
+      }
+    },
+    "Failed writing or syncing %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed writing or syncing %@"
+          }
+        }
+      }
+    },
+    "For 1 Hour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For 1 Hour"
+          }
+        }
+      }
+    },
+    "For 4 Hours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For 4 Hours"
+          }
+        }
+      }
+    },
+    "Frequency": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequency"
+          }
+        }
+      }
+    },
+    "Fri": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fri"
+          }
+        }
+      }
+    },
+    "Friday": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Friday"
+          }
+        }
+      }
+    },
+    "Full Disk Access": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Disk Access"
+          }
+        }
+      }
+    },
+    "Full Disk Access Required": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Disk Access Required"
+          }
+        }
+      }
+    },
+    "Full Disk Access is required to back up to MobileSync/Backup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Disk Access is required to back up to MobileSync/Backup"
+          }
+        }
+      }
+    },
+    "Grant Full Disk Access…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grant Full Disk Access…"
+          }
+        }
+      }
+    },
+    "Grant…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grant…"
+          }
+        }
+      }
+    },
+    "Installing Update v%@…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installing Update v%@…"
+          }
+        }
+      }
+    },
+    "Interval (Days)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interval (Days)"
+          }
+        }
+      }
+    },
+    "Invalid device UDID in state.json: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid device UDID in state.json: %@"
+          }
+        }
+      }
+    },
+    "Its existing backups stay on disk. To back it up again, you’ll need to pair it again.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its existing backups stay on disk. To back it up again, you’ll need to pair it again."
+          }
+        }
+      }
+    },
+    "Last Backup Failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last Backup Failed"
+          }
+        }
+      }
+    },
+    "Latest Backup: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latest Backup: %@"
+          }
+        }
+      }
+    },
+    "Leave empty to allow backups at any time. Ranges ending earlier than they start continue overnight.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave empty to allow backups at any time. Ranges ending earlier than they start continue overnight."
+          }
+        }
+      }
+    },
+    "Locked — Unlock to Back Up": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locked — Unlock to Back Up"
+          }
+        }
+      }
+    },
+    "Mon": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon"
+          }
+        }
+      }
+    },
+    "Monday": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monday"
+          }
+        }
+      }
+    },
+    "Multiple USB devices connected. Disconnect all but the device you want to pair.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multiple USB devices connected. Disconnect all but the device you want to pair."
+          }
+        }
+      }
+    },
+    "Never": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Never"
+          }
+        }
+      }
+    },
+    "New Password": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Password"
+          }
+        }
+      }
+    },
+    "No Backups Yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Backups Yet"
+          }
+        }
+      }
+    },
+    "No Devices": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Devices"
+          }
+        }
+      }
+    },
+    "No USB-connected device found. Connect your iPhone or iPad via USB and unlock it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No USB-connected device found. Connect your iPhone or iPad via USB and unlock it."
+          }
+        }
+      }
+    },
+    "No paired devices configured.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No paired devices configured."
+          }
+        }
+      }
+    },
+    "Not Reachable on Wi-Fi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Reachable on Wi-Fi"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Open Backups Folder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Backups Folder"
+          }
+        }
+      }
+    },
+    "Open Login Items": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Login Items"
+          }
+        }
+      }
+    },
+    "Open Logs Folder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Logs Folder"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      }
+    },
+    "Open at Login": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open at Login"
+          }
+        }
+      }
+    },
+    "Pair": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair"
+          }
+        }
+      }
+    },
+    "Pair New Device…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair New Device…"
+          }
+        }
+      }
+    },
+    "Pair a New Device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair a New Device"
+          }
+        }
+      }
+    },
+    "Pairing Device via USB…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pairing Device via USB…"
+          }
+        }
+      }
+    },
+    "Password Changed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password Changed"
+          }
+        }
+      }
+    },
+    "Password Required": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password Required"
+          }
+        }
+      }
+    },
+    "Passwords Don’t Match": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwords Don’t Match"
+          }
+        }
+      }
+    },
+    "Passwords can’t be empty.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwords can’t be empty."
+          }
+        }
+      }
+    },
+    "Permissions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permissions"
+          }
+        }
+      }
+    },
+    "Quit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit"
+          }
+        }
+      }
+    },
+    "Quit whyCloud Backup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit whyCloud Backup"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "Remove Time Range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Time Range"
+          }
+        }
+      }
+    },
+    "Remove time range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove time range"
+          }
+        }
+      }
+    },
+    "Remove “%@”?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove “%@”?"
+          }
+        }
+      }
+    },
+    "Remove “%@”…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove “%@”…"
+          }
+        }
+      }
+    },
+    "Required": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Required"
+          }
+        }
+      }
+    },
+    "Resume Backups": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume Backups"
+          }
+        }
+      }
+    },
+    "Sat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sat"
+          }
+        }
+      }
+    },
+    "Saturday": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturday"
+          }
+        }
+      }
+    },
+    "Settings…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings…"
+          }
+        }
+      }
+    },
+    "Show in Finder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        }
+      }
+    },
+    "Skip Backups": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip Backups"
+          }
+        }
+      }
+    },
+    "Snooze duration must be positive": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snooze duration must be positive"
+          }
+        }
+      }
+    },
+    "Stop Active Operation and Quit?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Active Operation and Quit?"
+          }
+        }
+      }
+    },
+    "Stop Active Operation and Update?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Active Operation and Update?"
+          }
+        }
+      }
+    },
+    "Stop Backing Up": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Backing Up"
+          }
+        }
+      }
+    },
+    "Sun": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sun"
+          }
+        }
+      }
+    },
+    "Sunday": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunday"
+          }
+        }
+      }
+    },
+    "This device no longer trusts your Mac. Connect it with a USB cable and choose Pair New Device… from the menu bar.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device no longer trusts your Mac. Connect it with a USB cable and choose Pair New Device… from the menu bar."
+          }
+        }
+      }
+    },
+    "Thu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thu"
+          }
+        }
+      }
+    },
+    "Thursday": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thursday"
+          }
+        }
+      }
+    },
+    "Tue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tue"
+          }
+        }
+      }
+    },
+    "Tuesday": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuesday"
+          }
+        }
+      }
+    },
+    "Turn Off": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Off"
+          }
+        }
+      }
+    },
+    "Turn Off Encryption for “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Off Encryption for “%@”"
+          }
+        }
+      }
+    },
+    "Turn Off Encryption…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Off Encryption…"
+          }
+        }
+      }
+    },
+    "Turn On": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On"
+          }
+        }
+      }
+    },
+    "Turn On Encryption for “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On Encryption for “%@”"
+          }
+        }
+      }
+    },
+    "Turn On Encryption…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On Encryption…"
+          }
+        }
+      }
+    },
+    "Turn on encrypted backups for %@ before backing up.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on encrypted backups for %@ before backing up."
+          }
+        }
+      }
+    },
+    "USB pairing is already in progress.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USB pairing is already in progress."
+          }
+        }
+      }
+    },
+    "Unknown device %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown device %@"
+          }
+        }
+      }
+    },
+    "Until Tomorrow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Until Tomorrow"
+          }
+        }
+      }
+    },
+    "Update & Relaunch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update & Relaunch"
+          }
+        }
+      }
+    },
+    "Update Check Failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Check Failed"
+          }
+        }
+      }
+    },
+    "Update to v%@ & Relaunch…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update to v%@ & Relaunch…"
+          }
+        }
+      }
+    },
+    "Updates Unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updates Unavailable"
+          }
+        }
+      }
+    },
+    "Updating Encryption…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updating Encryption…"
+          }
+        }
+      }
+    },
+    "Use the new password to restore future backups.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use the new password to restore future backups."
+          }
+        }
+      }
+    },
+    "Verify New Password": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify New Password"
+          }
+        }
+      }
+    },
+    "Verify Password": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify Password"
+          }
+        }
+      }
+    },
+    "Waiting for Another Backup…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for Another Backup…"
+          }
+        }
+      }
+    },
+    "Waiting to Start…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting to Start…"
+          }
+        }
+      }
+    },
+    "Wed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wed"
+          }
+        }
+      }
+    },
+    "Wednesday": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wednesday"
+          }
+        }
+      }
+    },
+    "Wi-Fi backups couldn’t be turned on, so use Back Up Now while connected by USB.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi backups couldn’t be turned on, so use Back Up Now while connected by USB."
+          }
+        }
+      }
+    },
+    "You’re Up to Date": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You’re Up to Date"
+          }
+        }
+      }
+    },
+    "backup already in progress for %@": {
+      "comment": "%@ is device UDID",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "backup already in progress for %@"
+          }
+        }
+      }
+    },
+    "backup canceled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "backup canceled"
+          }
+        }
+      }
+    },
+    "device escrow keybag is locked (unlock device once)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device escrow keybag is locked (unlock device once)"
+          }
+        }
+      }
+    },
+    "device is asleep: %@": {
+      "comment": "Backup error when device is asleep or disconnected; %@ is reason",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device is asleep: %@"
+          }
+        }
+      }
+    },
+    "device is locked with a passcode": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device is locked with a passcode"
+          }
+        }
+      }
+    },
+    "device not currently attached": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device not currently attached"
+          }
+        }
+      }
+    },
+    "device reported backup error %lld: %@": {
+      "comment": "%1$lld is numeric error code, %2$@ is error description",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device reported backup error %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "device trust / pairing record rejected (InvalidHostID) — re-pair over USB": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device trust / pairing record rejected (InvalidHostID) — re-pair over USB"
+          }
+        }
+      }
+    },
+    "device unreachable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device unreachable"
+          }
+        }
+      }
+    },
+    "device unreachable: %@": {
+      "comment": "Backup error when device cannot be reached; %@ is underlying reason or code",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "device unreachable: %@"
+          }
+        }
+      }
+    },
+    "encrypted backup required, but WillEncrypt is false on device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "encrypted backup required, but WillEncrypt is false on device"
+          }
+        }
+      }
+    },
+    "end time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "end time"
+          }
+        }
+      }
+    },
+    "failed to start AppleMobileBackup: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "failed to start AppleMobileBackup: %@"
+          }
+        }
+      }
+    },
+    "invalid %@ '%@' (expected HH:MM)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "invalid %1$@ '%2$@' (expected HH:MM)"
+          }
+        }
+      }
+    },
+    "macOS blocks access to MobileSync/Backup until whyCloud Backup has Full Disk Access.\n\nOpen System Settings ▸ Privacy & Security ▸ Full Disk Access?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS blocks access to MobileSync/Backup until whyCloud Backup has Full Disk Access.\n\nOpen System Settings ▸ Privacy & Security ▸ Full Disk Access?"
+          }
+        }
+      }
+    },
+    "macOS couldn’t open %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS couldn’t open %@."
+          }
+        }
+      }
+    },
+    "protocol error: %@": {
+      "comment": "%@ is technical error description",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "protocol error: %@"
+          }
+        }
+      }
+    },
+    "start time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "start time"
+          }
+        }
+      }
+    },
+    "whyCloud Backup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "whyCloud Backup"
+          }
+        }
+      }
+    },
+    "whyCloud Backup %@ Is Available": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "whyCloud Backup %@ Is Available"
+          }
+        }
+      }
+    },
+    "whyCloud Backup %@ is the latest version available.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "whyCloud Backup %@ is the latest version available."
+          }
+        }
+      }
+    },
+    "whyCloud Backup Couldn’t Start": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "whyCloud Backup Couldn’t Start"
+          }
+        }
+      }
+    },
+    "whyCloud Backup is already running in the menu bar.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "whyCloud Backup is already running in the menu bar."
+          }
+        }
+      }
+    },
+    "whyCloud Backup is backing up a device": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "whyCloud Backup is backing up a device"
+          }
+        }
+      }
+    },
+    "whyCloud Backup is switched off in System Settings ▸ General ▸ Login Items. Open Login Items to enable it?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "whyCloud Backup is switched off in System Settings ▸ General ▸ Login Items. Open Login Items to enable it?"
+          }
+        }
+      }
+    },
+    "–": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "–"
+          }
+        }
+      }
+    },
+    "“%@” Is Ready": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” Is Ready"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

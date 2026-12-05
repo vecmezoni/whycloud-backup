@@ -1,0 +1,12 @@
+/.build
+/.swiftpm
+.DS_Store
+*.log
+*.swp
+/dist
+*.app
+/.metrics
+*.xcodeproj
+*.xcworkspace
+/build
+/Info.plist
